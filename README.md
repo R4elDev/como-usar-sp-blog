@@ -12,6 +12,16 @@ Verificações auxiliares: `node scripts/check.mjs` confere links e recursos do 
 
 ## Atualizar conteúdo
 
+### Verificação mobile e imagens
+
+Com `npm run preview` ativo, `node scripts/mobile.mjs antes` e `node scripts/mobile.mjs depois` medem 360, 375, 390, 412, 430 e 844 px (paisagem), com capturas em `.preview/mobile/`. O Chrome local usa CDP, sem depender da largura mínima da janela do Windows; pode exigir autorização fora do sandbox. O relatório registra bytes sem compressão HTTP, sem cache e após rolar a página inteira.
+
+Depois de trocar imagens, rode localmente `node scripts/mobile-images.mjs`: o Chrome gera WebP de qualidade 94 em 480, 800 e largura original, sem instalar dependências. Inclua `public/responsive/` na entrega. O build valida o hash das fontes; PNG alterado sem variantes volta ao original com aviso. A Netlify não precisa de Chrome. Os PNGs originais continuam disponíveis para ampliar detalhes e as dimensões reais reservam espaço antes do carregamento.
+
+O export de produção remove somente o runtime de hidratação e os dados de navegação do Next, pois o diário usa componentes de servidor e links HTML comuns. `scripts/static-html.mjs` interrompe o build se aparecer `use client`, `next/link` ou `next/script`, exigindo revisão dessa escolha. O futuro motor de lettering pode carregar um script independente, respeitando `prefers-reduced-motion`; scripts independentes não são removidos. O preview é necessário para conferir essa entrega; o modo dev mantém o runtime do Next.
+
+## Atualizar conte?do
+
 Execute manualmente `npm run sync`. A origem padrão é `../como-usar-sp`; para outra origem use `npm run sync -- <pasta>` ou a variável `SOURCE_REPO`. O sync copia os artigos, PNGs e logo e divide as decisões em `content/adrs/adr-NNN.md`. Não apaga conteúdo local e preserva `content/dias.json` quando já existe. Arquivos com o mesmo nome são atualizados.
 
 Edite `content/dias.json` para associar novas pastas de artigo ao dia correto e ajustar título/resumo. Dias sem artigos ou ADRs aparecem como “Em breve”. A data da ADR define seu dia: 30/11/2026 é o Dia 01; datas fora dos sete dias causam erro de build. Revise texto e imagens antes de incluir no repositório: o filtro de dados pessoais do sync é apenas uma verificação auxiliar, e não lê o conteúdo das imagens.

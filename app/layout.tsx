@@ -1,10 +1,11 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import '../styles/tokens.css';
 import '../styles/global.css';
 export const metadata: Metadata = {
   title: { default: 'Como Usar SP · Diário de construção', template: '%s · Como Usar SP' },
   description: 'Sete dias construindo em público um assistente de IA para explicar trajetos de transporte público em São Paulo. Artigos e decisões de arquitetura.',
 };
+export const viewport: Viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 export default function Layout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="pt-BR"><body>
     <a className="skip" href="#conteudo">Pular para o conteúdo</a>

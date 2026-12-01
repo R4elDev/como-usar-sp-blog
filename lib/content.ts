@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
 import sanitizeHtml from 'sanitize-html';
+import { imageProps } from './images.ts';
 
 export type Day = { numero: number; titulo: string; resumo: string; posts: string[] };
 export type Post = { slug: string; title: string; body: string; day: number; images: string[] };
@@ -46,15 +47,18 @@ export function markdown(text: string, assetBase = '') {
   const html = marked.parse(text, { async: false, renderer });
   return sanitizeHtml(html, {
     allowedTags: sanitizeHtml.defaults.allowedTags.concat(['img']),
-    allowedAttributes: { a: ['href', 'title'], img: ['src', 'alt', 'loading'], code: ['class'] },
+    allowedAttributes: { a: ['href', 'title'], img: ['src', 'srcset', 'sizes', 'width', 'height', 'alt', 'loading', 'decoding'], code: ['class'], pre: ['tabindex', 'role', 'aria-label'], table: ['tabindex', 'role', 'aria-label'] },
     allowedSchemes: ['https', 'http'],
     allowProtocolRelative: false,
     transformTags: {
+      pre: () => ({ tagName: 'pre', attribs: { tabindex: '0', role: 'region', 'aria-label': 'Código com rolagem horizontal' } }),
+      table: () => ({ tagName: 'table', attribs: { tabindex: '0', role: 'table', 'aria-label': 'Tabela com rolagem horizontal' } }),
       img: (_tag, attrs) => {
         const src = attrs.src || '';
         const local = /^(?:prints\/)?([a-zA-Z0-9._-]+\.(?:png|jpe?g|webp))$/i.exec(src);
         const safe = local && assetBase ? `${assetBase}/${local[1]}` : src.startsWith('/posts/') && !src.includes('..') ? src : '';
-        return { tagName: 'img', attribs: { src: safe, alt: attrs.alt || 'Imagem do registro de desenvolvimento', loading: 'lazy' } };
+        const props = safe ? imageProps(safe) : null;
+        return { tagName: 'img', attribs: { src: props?.src || '', ...(props ? { width: String(props.width), height: String(props.height), ...(props.srcSet ? { srcset: props.srcSet, sizes: props.sizes! } : {}) } : {}), alt: attrs.alt || 'Imagem do registro de desenvolvimento', loading: 'lazy', decoding: 'async' } };
       },
     },
     exclusiveFilter: frame => frame.tag === 'img' && !frame.attribs.src,

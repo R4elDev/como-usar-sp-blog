@@ -4,8 +4,9 @@ const html = markdown('<script>alert(1)</script>\n\n![fora](https://example.com/
 assert(!html.includes('<script'));
 assert(!html.includes('src='));
 assert(!html.includes('javascript:'));
-const local = markdown('![local](prints/print.png)', '/posts/teste');
-assert(local.includes('/posts/teste/print.png'));
+const local = markdown('![local](prints/print.png)', '/posts/01-dia-1-problema-e-escolhas');
+assert(local.includes('/responsive/01-dia-1-problema-e-escolhas/print.png-'));
+assert(local.includes('srcset=') && local.includes('width="1200"')); 
 assert(markdown('Ver ADR-011.').includes('/adr/adr-011/'));
 assert.equal((markdown('[ADR-011](/adr/adr-011/)').match(/<a /g) || []).length, 1);
 console.log('Sanitização passou: scripts, imagens externas e javascript bloqueados; imagens e ADRs locais preservadas.');

@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node scripts/assets.mjs && next dev",
     "sync": "node scripts/sync.mjs",
-    "build": "node scripts/assets.mjs && next build",
+    "build": "node scripts/assets.mjs && next build && node scripts/static-html.mjs",
     "preview": "node scripts/serve.mjs"
   },
   "dependencies": {

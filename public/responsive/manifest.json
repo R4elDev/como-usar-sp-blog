@@ -1,0 +1,134 @@
+{
+  "/posts/01-dia-1-problema-e-escolhas/capa.png": {
+    "hash": "4fabdf0d479aaaa9abd3fc36df898ced20347fe4d842b681ac239ddc3d45286a",
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/responsive/01-dia-1-problema-e-escolhas/capa.png-480.webp",
+        "bytes": 38234
+      },
+      {
+        "width": 800,
+        "src": "/responsive/01-dia-1-problema-e-escolhas/capa.png-800.webp",
+        "bytes": 98568
+      },
+      {
+        "width": 1200,
+        "src": "/responsive/01-dia-1-problema-e-escolhas/capa.png-1200.webp",
+        "bytes": 244546
+      }
+    ]
+  },
+  "/posts/01-dia-1-problema-e-escolhas/print.png": {
+    "hash": "dad6f42b033e8a65dc83ccbdb7a90cd189dc25e622b7cfadaefa0a65cebdcd0d",
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/responsive/01-dia-1-problema-e-escolhas/print.png-480.webp",
+        "bytes": 30016
+      },
+      {
+        "width": 800,
+        "src": "/responsive/01-dia-1-problema-e-escolhas/print.png-800.webp",
+        "bytes": 69096
+      },
+      {
+        "width": 1200,
+        "src": "/responsive/01-dia-1-problema-e-escolhas/print.png-1200.webp",
+        "bytes": 157832
+      }
+    ]
+  },
+  "/posts/02-antes-de-codar-escopo-em-skills/capa.png": {
+    "hash": "80b1f1468c527ecb0ed927fcc8323e2b76cbab50220f53639f2bf49fde39b531",
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/responsive/02-antes-de-codar-escopo-em-skills/capa.png-480.webp",
+        "bytes": 38936
+      },
+      {
+        "width": 800,
+        "src": "/responsive/02-antes-de-codar-escopo-em-skills/capa.png-800.webp",
+        "bytes": 99856
+      },
+      {
+        "width": 1200,
+        "src": "/responsive/02-antes-de-codar-escopo-em-skills/capa.png-1200.webp",
+        "bytes": 246532
+      }
+    ]
+  },
+  "/posts/02-antes-de-codar-escopo-em-skills/print.png": {
+    "hash": "0973db1731ccd815ddeafd2331af75bddcb339bc5e38d705090987506c418969",
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/responsive/02-antes-de-codar-escopo-em-skills/print.png-480.webp",
+        "bytes": 29102
+      },
+      {
+        "width": 800,
+        "src": "/responsive/02-antes-de-codar-escopo-em-skills/print.png-800.webp",
+        "bytes": 67010
+      },
+      {
+        "width": 1200,
+        "src": "/responsive/02-antes-de-codar-escopo-em-skills/print.png-1200.webp",
+        "bytes": 150332
+      }
+    ]
+  },
+  "/posts/03-meu-time-de-agentes/capa.png": {
+    "hash": "93817cecf0465cdd6387fb00f7ecbbd731cd44f4189dfc10e6e77cb6c732ff62",
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/responsive/03-meu-time-de-agentes/capa.png-480.webp",
+        "bytes": 39114
+      },
+      {
+        "width": 800,
+        "src": "/responsive/03-meu-time-de-agentes/capa.png-800.webp",
+        "bytes": 100460
+      },
+      {
+        "width": 1200,
+        "src": "/responsive/03-meu-time-de-agentes/capa.png-1200.webp",
+        "bytes": 247216
+      }
+    ]
+  },
+  "/posts/03-meu-time-de-agentes/print.png": {
+    "hash": "8f3ed72b240273501bbedbd7075685476c9045613293bebb140465e14580e39c",
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/responsive/03-meu-time-de-agentes/print.png-480.webp",
+        "bytes": 31568
+      },
+      {
+        "width": 800,
+        "src": "/responsive/03-meu-time-de-agentes/print.png-800.webp",
+        "bytes": 72884
+      },
+      {
+        "width": 1200,
+        "src": "/responsive/03-meu-time-de-agentes/print.png-1200.webp",
+        "bytes": 151806
+      }
+    ]
+  }
+}
