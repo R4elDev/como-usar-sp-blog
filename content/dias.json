@@ -1,0 +1,41 @@
+{
+  "1": {
+    "titulo": "Discovery e arquitetura",
+    "resumo": "Fontes de dados mapeadas, arquitetura e decisões, repositório criado",
+    "posts": [
+      "01-dia-1-problema-e-escolhas",
+      "02-antes-de-codar-escopo-em-skills",
+      "03-meu-time-de-agentes"
+    ]
+  },
+  "2": {
+    "titulo": "Backend e dados",
+    "resumo": "FastAPI, schemas Pydantic, ingestão e validação do GTFS (ônibus, metrô e trem), camada curada de correções, ferramentas de transporte, primeiro trajeto validado",
+    "posts": []
+  },
+  "3": {
+    "titulo": "Engenharia de IA",
+    "resumo": "Bedrock, grafo LangGraph, estados, nós, fluxos condicionais, Langfuse inicial",
+    "posts": []
+  },
+  "4": {
+    "titulo": "Observabilidade e avaliação",
+    "resumo": "Traces refinados, custo e latência, dataset de avaliação, testes determinísticos, LLM-as-a-Judge",
+    "posts": []
+  },
+  "5": {
+    "titulo": "Frontend",
+    "resumo": "Next.js, design system, chat com streaming, exibição das rotas",
+    "posts": []
+  },
+  "6": {
+    "titulo": "Testes e infraestrutura",
+    "resumo": "Pytest, integração, tratamento de falhas, Docker, CI/CD, deploy na AWS",
+    "posts": []
+  },
+  "7": {
+    "titulo": "Lançamento",
+    "resumo": "Correções finais, documentação, métricas de avaliação, vídeo de demonstração, publicação",
+    "posts": []
+  }
+}

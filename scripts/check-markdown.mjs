@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import { markdown } from '../lib/content.ts';
+const html = markdown('<script>alert(1)</script>\n\n![fora](https://example.com/x.png) [ruim](javascript:alert(1))');
+assert(!html.includes('<script'));
+assert(!html.includes('src='));
+assert(!html.includes('javascript:'));
+const local = markdown('![local](prints/print.png)', '/posts/teste');
+assert(local.includes('/posts/teste/print.png'));
+assert(markdown('Ver ADR-011.').includes('/adr/adr-011/'));
+assert.equal((markdown('[ADR-011](/adr/adr-011/)').match(/<a /g) || []).length, 1);
+console.log('Sanitização passou: scripts, imagens externas e javascript bloqueados; imagens e ADRs locais preservadas.');

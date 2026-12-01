@@ -1,0 +1,1 @@
+export default function NotFound() { return <section className="page-heading"><p className="eyebrow">Página não encontrada</p><h1>Este caminho ainda não existe.</h1><p><a href="/">Voltar aos sete dias de construção</a></p></section>; }
